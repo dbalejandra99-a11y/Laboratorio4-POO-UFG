@@ -21,4 +21,3 @@ Aplicación de consola desarrollada en Java con Apache Maven que lee registros d
 3. Abrir el proyecto en Apache NetBeans.
 4. Ejecutar **Clean and Build** para descargar las dependencias de Maven (`poi` y `poi-ooxml`).
 5. Ejecutar la clase principal `Main.java`.
-6.
